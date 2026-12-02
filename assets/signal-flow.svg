@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="210" viewBox="0 0 800 210" role="img" aria-labelledby="title">
+  <title id="title">Automação e Dados</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#08111f"/>
+      <stop offset="1" stop-color="#1b1030"/>
+    </linearGradient>
+    <linearGradient id="signal">
+      <stop stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="#435575" stroke-opacity=".22"/>
+    </pattern>
+  </defs>
+
+  <style>
+    @media (prefers-reduced-motion: reduce) { .packet { display: none; } }
+  </style>
+
+  <rect x="1" y="1" width="798" height="208" rx="20" fill="url(#bg)" stroke="#344464"/>
+  <rect x="2" y="2" width="796" height="206" rx="19" fill="url(#grid)"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="30" y="42" fill="#67e8f9" font-size="18" font-weight="700">&gt; MATHEUS CUNHA</text>
+    <text x="770" y="42" text-anchor="end" fill="#b9c9e6" font-size="15">SOFTWARE / DATA OPS</text>
+
+    <path d="M100 112H700" stroke="url(#signal)" stroke-width="2" stroke-opacity=".65"/>
+
+    <g fill="#111a30" stroke-width="2">
+      <circle cx="100" cy="112" r="13" stroke="#67e8f9"/>
+      <circle cx="300" cy="112" r="13" stroke="#7dd3fc"/>
+      <circle cx="500" cy="112" r="13" stroke="#a5b4fc"/>
+      <circle cx="700" cy="112" r="13" stroke="#c4b5fd"/>
+    </g>
+
+    <g fill="#f1f5ff" text-anchor="middle" font-size="21" font-weight="700">
+      <text x="300" y="163">Automação</text>
+      <text x="500" y="163">Dados</text>
+    </g>
+
+    <g class="packet">
+      <circle r="13" fill="#67e8f9" opacity=".24"/>
+      <circle r="5" fill="#ecfeff"/>
+      <animateMotion path="M100 112H700" dur="3s" repeatCount="3" fill="freeze"/>
+    </g>
+  </g>
+</svg>
