@@ -1,11 +1,11 @@
-![Matheus Cunha · Código, integração, automação e dados](./assets/signal-flow.svg)
+![Matheus Cunha: desenvolvimento de software, automação, pipelines e análise de dados](./assets/signal-flow.svg)
 
-## Do script ao pipeline.
+## Sejam Bem-Vindos, meus caros!
 
-Sou **Matheus Cunha**, desenvolvedor de software na **TIM Brasil**,
+Sou **Matheus Cunha**, Desenvolvedor de Software na **TIM Brasil**,
 formado em Engenharia de Software e com 2 anos de experiência profissional.
 
-**Escrevo código para integrar sistemas, automatizar tarefas e construir pipelines de dados.**
+**Meu objetivo é construir soluções com tecnologia através de automações e pipelines de dados.**
 
 <details>
 <summary><code>$ cat stack.yml</code> · Minha stack</summary>
