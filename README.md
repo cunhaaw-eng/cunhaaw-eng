@@ -1,16 +1,28 @@
-## Hi there 👋
+![Matheus Cunha · Código, integração, automação e dados](./assets/signal-flow.svg)
 
-<!--
-**cunhaaw-eng/cunhaaw-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Do script ao pipeline.
 
-Here are some ideas to get you started:
+Sou **Matheus Cunha**, desenvolvedor de software na **TIM Brasil**,
+formado em Engenharia de Software e com 2 anos de experiência profissional.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Escrevo código para integrar sistemas, automatizar tarefas e construir pipelines de dados.**
+
+<details>
+<summary><code>$ cat stack.yml</code> · Minha stack</summary>
+
+```yaml
+backend:
+  linguagens: [JavaScript, Python, Perl]
+  ferramentas: [Node.js, Node-RED]
+  integração: [APIs REST]
+
+dados:
+  linguagens: [Python, SQL, PL/SQL]
+  bancos: [Oracle, IBM DB2, MySQL]
+  ferramentas: [Apache Airflow, Power BI]
+  práticas: [ETL, análise de dados, estatística]
+```
+
+</details>
+
+[**Explorar meus repositórios ↗**](https://github.com/cunhaaw-eng?tab=repositories)
