@@ -35,8 +35,10 @@
     </g>
 
     <g fill="#f1f5ff" text-anchor="middle" font-size="21" font-weight="700">
-      <text x="300" y="163">Automação</text>
-      <text x="500" y="163">Dados</text>
+      <text x="100" y="163">Software Dev</text>
+      <text x="300" y="163">Automation</text>
+      <text x="500" y="163">Data Pipelines</text>
+      <text x="700" y="163">Data & Analytics</text>
     </g>
 
     <g class="packet">
