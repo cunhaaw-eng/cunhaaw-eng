@@ -1,4 +1,4 @@
-![Matheus Cunha: desenvolvimento de software, automação, pipelines e análise de dados](./assets/signal-flow.svg)
+![Matheus Cunha: desenvolvimento de software, automação, pipelines e análise de dados](assets/signal-flow.svg)
 
 ## Sejam Bem-Vindos, meus caros!
 
