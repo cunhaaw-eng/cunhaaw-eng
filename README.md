@@ -3,12 +3,12 @@
 ## Sejam Bem-Vindos, meus caros!
 
 Sou **Matheus Cunha**, Desenvolvedor de Software na **TIM Brasil**,
-formado em Engenharia de Software e com 2 anos de experiência profissional.
+graduando em Engenharia de Software e com 2 anos de experiência profissional.
 
 **Meu objetivo é construir soluções com tecnologia através de automações e pipelines de dados.**
 
-<details>
-<summary><code>$ cat stack.yml</code> · Minha stack</summary>
+<details open>
+<summary><code>$ cat stack.yml</code> · Minha Stack:</summary>
 
 ```yaml
 backend:
