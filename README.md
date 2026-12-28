@@ -2,10 +2,10 @@
 
 ## Sejam Bem-Vindos, meus caros!
 
-Sou **Matheus Cunha**, Desenvolvedor de Software na **TIM Brasil**,
-graduando em Engenharia de Software e com 2 anos de experiência profissional.
+Sou **Matheus Cunha**, Desenvolvedor de Software na **TIM Brasil** e
+graduado em Engenharia de Software.
 
-**Meu objetivo é construir soluções com tecnologia através de automações e pipelines de dados.**
+**Meu objetivo é construir soluções com tecnologia através de automações e dados.**
 
 <details open>
 <summary><code>$ cat stack.yml</code> · Minha Stack:</summary>
